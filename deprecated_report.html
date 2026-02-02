@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Apple API Deprecation Report</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            border-bottom: 3px solid #007AFF;
+            padding-bottom: 10px;
+        }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .stat-card {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 6px;
+            border-left: 4px solid #007AFF;
+        }
+        .stat-value {
+            font-size: 32px;
+            font-weight: bold;
+            color: #007AFF;
+        }
+        .stat-label {
+            color: #666;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+        .file-section {
+            margin: 30px 0;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+        .file-header {
+            background: #f8f9fa;
+            padding: 15px;
+            border-bottom: 1px solid #ddd;
+            font-weight: bold;
+        }
+        .usage-item {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+        }
+        .usage-item:last-child {
+            border-bottom: none;
+        }
+        .severity-error { border-left: 4px solid #dc3545; }
+        .severity-warning { border-left: 4px solid #ffc107; }
+        .severity-info { border-left: 4px solid #17a2b8; }
+        .api-name {
+            font-size: 16px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 8px;
+        }
+        .api-details {
+            font-size: 14px;
+            color: #666;
+            margin: 4px 0;
+        }
+        .code-context {
+            background: #f8f9fa;
+            padding: 10px;
+            border-radius: 4px;
+            font-family: 'Monaco', 'Courier New', monospace;
+            font-size: 13px;
+            margin-top: 8px;
+            overflow-x: auto;
+        }
+        .badge {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-right: 5px;
+        }
+        .badge-error { background: #dc3545; color: white; }
+        .badge-warning { background: #ffc107; color: #333; }
+        .badge-info { background: #17a2b8; color: white; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 Apple API Deprecation Report</h1>
+        <p>Generated: 2026-01-31 01:28:55</p>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-value">4</div>
+                <div class="stat-label">Files Scanned</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">17</div>
+                <div class="stat-label">Deprecated APIs Found</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">3</div>
+                <div class="stat-label">Files with Issues</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">182</div>
+                <div class="stat-label">Total Lines</div>
+            </div>
+        </div>
+
+        <div class="file-section">
+            <div class="file-header">
+                📄 SampleProject/Models/NetworkManager.swift <span style="color: #999;">(5 issues)</span>
+            </div>
+
+            <div class="usage-item severity-error">
+                <div class="api-name">
+                    <span class="badge badge-error">ERROR</span>
+                    NSURLConnection
+                </div>
+                <div class="api-details">📍 Line 6 | Type: Class | Framework: Foundation</div>
+                <div class="api-details">⚠️ Deprecated: iOS 9.0</div>
+                <div class="api-details">💡 Replacement: NSURLSession</div>
+                <div class="code-context">var connection: NSURLConnection?</div>
+            </div>
+
+            <div class="usage-item severity-error">
+                <div class="api-name">
+                    <span class="badge badge-error">ERROR</span>
+                    NSURLConnection
+                </div>
+                <div class="api-details">📍 Line 11 | Type: Class | Framework: Foundation</div>
+                <div class="api-details">⚠️ Deprecated: iOS 9.0</div>
+                <div class="api-details">💡 Replacement: NSURLSession</div>
+                <div class="code-context">connection = NSURLConnection(request: request, delegate: nil)</div>
+            </div>
+
+            <div class="usage-item severity-info">
+                <div class="api-name">
+                    <span class="badge badge-info">INFO</span>
+                    PropertyListSerialization.propertyList(from:options:format:)
+                </div>
+                <div class="api-details">📍 Line 18 | Type: Method | Framework: Foundation</div>
+                <div class="api-details">⚠️ Deprecated: iOS none</div>
+                <div class="api-details">💡 Replacement: Modern Swift APIs</div>
+                <div class="code-context">return try PropertyListSerialization.propertyList(from: data,</div>
+            </div>
+
+            <div class="usage-item severity-error">
+                <div class="api-name">
+                    <span class="badge badge-error">ERROR</span>
+                    UILocalNotification
+                </div>
+                <div class="api-details">📍 Line 28 | Type: Class | Framework: UIKit</div>
+                <div class="api-details">⚠️ Deprecated: iOS 10.0</div>
+                <div class="api-details">💡 Replacement: UNNotificationRequest</div>
+                <div class="code-context">let notification = UILocalNotification()</div>
+            </div>
+
+            <div class="usage-item severity-error">
+                <div class="api-name">
+                    <span class="badge badge-error">ERROR</span>
+                    UIApplication.registerUserNotificationSettings
+                </div>
+                <div class="api-details">📍 Line 39 | Type: Method | Framework: UIKit</div>
+                <div class="api-details">⚠️ Deprecated: iOS 10.0</div>
+                <div class="api-details">💡 Replacement: UNUserNotificationCenter</div>
+                <div class="code-context">UIApplication.shared.registerUserNotificationSettings(settings)</div>
+            </div>
+        </div>
+
+        <div class="file-section">
+            <div class="file-header">
+                📄 SampleProject/Utilities/ContactsUtility.swift <span style="color: #999;">(3 issues)</span>
+            </div>
+
+            <div class="usage-item severity-error">
+                <div class="api-name">
+                    <span class="badge badge-error">ERROR</span>
+                    ABAddressBookCreate
+                </div>
+                <div class="api-details">📍 Line 8 | Type: Function | Framework: AddressBook</div>
+                <div class="api-details">⚠️ Deprecated: iOS 9.0</div>
+                <div class="api-details">💡 Replacement: Contacts framework</div>
+                <div class="code-context">let addressBook = ABAddressBookCreate()?.takeRetainedValue()</div>
+            </div>
+
+            <div class="usage-item severity-error">
+                <div class="api-name">
+                    <span class="badge badge-error">ERROR</span>
+                    UIImagePickerController.allowsImageEditing
+                </div>
+                <div class="api-details">📍 Line 26 | Type: Property | Framework: UIKit</div>
+                <div class="api-details">⚠️ Deprecated: iOS 3.1</div>
+                <div class="api-details">💡 Replacement: allowsEditing</div>
+                <div class="code-context">picker.allowsImageEditing = true</div>
+            </div>
+
+            <div class="usage-item severity-error">
+                <div class="api-name">
+                    <span class="badge badge-error">ERROR</span>
+                    UIScreen.applicationFrame
+                </div>
+                <div class="api-details">📍 Line 34 | Type: Property | Framework: UIKit</div>
+                <div class="api-details">⚠️ Deprecated: iOS 9.0</div>
+                <div class="api-details">💡 Replacement: UIScreen.bounds</div>
+                <div class="code-context">return UIScreen.main.applicationFrame</div>
+            </div>
+        </div>
+
+        <div class="file-section">
+            <div class="file-header">
+                📄 SampleProject/ViewControllers/MainViewController.swift <span style="color: #999;">(9 issues)</span>
+            </div>
+
+            <div class="usage-item severity-warning">
+                <div class="api-name">
+                    <span class="badge badge-warning">WARNING</span>
+                    UIWebView
+                </div>
+                <div class="api-details">📍 Line 7 | Type: Class | Framework: UIKit</div>
+                <div class="api-details">⚠️ Deprecated: iOS 12.0</div>
+                <div class="api-details">💡 Replacement: WKWebView</div>
+                <div class="code-context">var webView: UIWebView?</div>
+            </div>
+
+            <div class="usage-item severity-error">
+                <div class="api-name">
+                    <span class="badge badge-error">ERROR</span>
+                    UIAlertView
+                </div>
+                <div class="api-details">📍 Line 10 | Type: Class | Framework: UIKit</div>
+                <div class="api-details">⚠️ Deprecated: iOS 9.0</div>
+                <div class="api-details">💡 Replacement: UIAlertController</div>
+                <div class="code-context">var alertView: UIAlertView?</div>
+            </div>
+
+            <div class="usage-item severity-warning">
+                <div class="api-name">
+                    <span class="badge badge-warning">WARNING</span>
+                    UIWebView
+                </div>
+                <div class="api-details">📍 Line 16 | Type: Class | Framework: UIKit</div>
+                <div class="api-details">⚠️ Deprecated: iOS 12.0</div>
+                <div class="api-details">💡 Replacement: WKWebView</div>
+                <div class="code-context">webView = UIWebView(frame: view.bounds)</div>
+            </div>
+
+            <div class="usage-item severity-warning">
+                <div class="api-name">
+                    <span class="badge badge-warning">WARNING</span>
+                    UIApplication.statusBarOrientation
+                </div>
+                <div class="api-details">📍 Line 22 | Type: Property | Framework: UIKit</div>
+                <div class="api-details">⚠️ Deprecated: iOS 13.0</div>
+                <div class="api-details">💡 Replacement: UIWindowScene.interfaceOrientation</div>
+                <div class="code-context">let orientation = UIApplication.shared.statusBarOrientation</div>
+            </div>
+
+            <div class="usage-item severity-warning">
+                <div class="api-name">
+                    <span class="badge badge-warning">WARNING</span>
+                    UIApplication.statusBarFrame
+                </div>
+                <div class="api-details">📍 Line 23 | Type: Property | Framework: UIKit</div>
+                <div class="api-details">⚠️ Deprecated: iOS 13.0</div>
+                <div class="api-details">💡 Replacement: UIWindowScene.statusBarManager.statusBarFrame</div>
+                <div class="code-context">let frame = UIApplication.shared.statusBarFrame</div>
+            </div>
+
+            <div class="usage-item severity-error">
+                <div class="api-name">
+                    <span class="badge badge-error">ERROR</span>
+                    UIApplication.setStatusBarHidden
+                </div>
+                <div class="api-details">📍 Line 33 | Type: Method | Framework: UIKit</div>
+                <div class="api-details">⚠️ Deprecated: iOS 9.0</div>
+                <div class="api-details">💡 Replacement: prefersStatusBarHidden</div>
+                <div class="code-context">UIApplication.shared.setStatusBarHidden(false, with: .fade)</div>
+            </div>
+
+            <div class="usage-item severity-error">
+                <div class="api-name">
+                    <span class="badge badge-error">ERROR</span>
+                    UIApplication.setStatusBarStyle
+                </div>
+                <div class="api-details">📍 Line 36 | Type: Method | Framework: UIKit</div>
+                <div class="api-details">⚠️ Deprecated: iOS 9.0</div>
+                <div class="api-details">💡 Replacement: preferredStatusBarStyle</div>
+                <div class="code-context">UIApplication.shared.setStatusBarStyle(.lightContent, animated: true)</div>
+            </div>
+
+            <div class="usage-item severity-error">
+                <div class="api-name">
+                    <span class="badge badge-error">ERROR</span>
+                    UIAlertView
+                </div>
+                <div class="api-details">📍 Line 41 | Type: Class | Framework: UIKit</div>
+                <div class="api-details">⚠️ Deprecated: iOS 9.0</div>
+                <div class="api-details">💡 Replacement: UIAlertController</div>
+                <div class="code-context">let alert = UIAlertView(title: "Warning",</div>
+            </div>
+
+            <div class="usage-item severity-error">
+                <div class="api-name">
+                    <span class="badge badge-error">ERROR</span>
+                    UIActionSheet
+                </div>
+                <div class="api-details">📍 Line 50 | Type: Class | Framework: UIKit</div>
+                <div class="api-details">⚠️ Deprecated: iOS 8.3</div>
+                <div class="api-details">💡 Replacement: UIAlertController</div>
+                <div class="code-context">let actionSheet = UIActionSheet(title: "Choose Action",</div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

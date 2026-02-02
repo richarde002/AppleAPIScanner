@@ -1,0 +1,198 @@
+{
+  "generated": "2026-01-31T01:28:57.690938",
+  "statistics": {
+    "files_scanned": 4,
+    "total_lines": 182,
+    "deprecated_usages": 17,
+    "files_with_issues": 3
+  },
+  "usages": [
+    {
+      "file_path": "SampleProject/Utilities/ContactsUtility.swift",
+      "line_number": 8,
+      "api_name": "ABAddressBookCreate",
+      "api_type": "function",
+      "framework": "AddressBook",
+      "deprecated_version": "9.0",
+      "replacement": "Contacts framework",
+      "context": "let addressBook = ABAddressBookCreate()?.takeRetainedValue()",
+      "severity": "error"
+    },
+    {
+      "file_path": "SampleProject/Utilities/ContactsUtility.swift",
+      "line_number": 26,
+      "api_name": "UIImagePickerController.allowsImageEditing",
+      "api_type": "property",
+      "framework": "UIKit",
+      "deprecated_version": "3.1",
+      "replacement": "allowsEditing",
+      "context": "picker.allowsImageEditing = true",
+      "severity": "error"
+    },
+    {
+      "file_path": "SampleProject/Utilities/ContactsUtility.swift",
+      "line_number": 34,
+      "api_name": "UIScreen.applicationFrame",
+      "api_type": "property",
+      "framework": "UIKit",
+      "deprecated_version": "9.0",
+      "replacement": "UIScreen.bounds",
+      "context": "return UIScreen.main.applicationFrame",
+      "severity": "error"
+    },
+    {
+      "file_path": "SampleProject/Models/NetworkManager.swift",
+      "line_number": 6,
+      "api_name": "NSURLConnection",
+      "api_type": "class",
+      "framework": "Foundation",
+      "deprecated_version": "9.0",
+      "replacement": "NSURLSession",
+      "context": "var connection: NSURLConnection?",
+      "severity": "error"
+    },
+    {
+      "file_path": "SampleProject/Models/NetworkManager.swift",
+      "line_number": 11,
+      "api_name": "NSURLConnection",
+      "api_type": "class",
+      "framework": "Foundation",
+      "deprecated_version": "9.0",
+      "replacement": "NSURLSession",
+      "context": "connection = NSURLConnection(request: request, delegate: nil)",
+      "severity": "error"
+    },
+    {
+      "file_path": "SampleProject/Models/NetworkManager.swift",
+      "line_number": 18,
+      "api_name": "PropertyListSerialization.propertyList(from:options:format:)",
+      "api_type": "method",
+      "framework": "Foundation",
+      "deprecated_version": "none",
+      "replacement": "Modern Swift APIs",
+      "context": "return try PropertyListSerialization.propertyList(from: data,",
+      "severity": "info"
+    },
+    {
+      "file_path": "SampleProject/Models/NetworkManager.swift",
+      "line_number": 28,
+      "api_name": "UILocalNotification",
+      "api_type": "class",
+      "framework": "UIKit",
+      "deprecated_version": "10.0",
+      "replacement": "UNNotificationRequest",
+      "context": "let notification = UILocalNotification()",
+      "severity": "error"
+    },
+    {
+      "file_path": "SampleProject/Models/NetworkManager.swift",
+      "line_number": 39,
+      "api_name": "UIApplication.registerUserNotificationSettings",
+      "api_type": "method",
+      "framework": "UIKit",
+      "deprecated_version": "10.0",
+      "replacement": "UNUserNotificationCenter",
+      "context": "UIApplication.shared.registerUserNotificationSettings(settings)",
+      "severity": "error"
+    },
+    {
+      "file_path": "SampleProject/ViewControllers/MainViewController.swift",
+      "line_number": 7,
+      "api_name": "UIWebView",
+      "api_type": "class",
+      "framework": "UIKit",
+      "deprecated_version": "12.0",
+      "replacement": "WKWebView",
+      "context": "var webView: UIWebView?",
+      "severity": "warning"
+    },
+    {
+      "file_path": "SampleProject/ViewControllers/MainViewController.swift",
+      "line_number": 10,
+      "api_name": "UIAlertView",
+      "api_type": "class",
+      "framework": "UIKit",
+      "deprecated_version": "9.0",
+      "replacement": "UIAlertController",
+      "context": "var alertView: UIAlertView?",
+      "severity": "error"
+    },
+    {
+      "file_path": "SampleProject/ViewControllers/MainViewController.swift",
+      "line_number": 16,
+      "api_name": "UIWebView",
+      "api_type": "class",
+      "framework": "UIKit",
+      "deprecated_version": "12.0",
+      "replacement": "WKWebView",
+      "context": "webView = UIWebView(frame: view.bounds)",
+      "severity": "warning"
+    },
+    {
+      "file_path": "SampleProject/ViewControllers/MainViewController.swift",
+      "line_number": 22,
+      "api_name": "UIApplication.statusBarOrientation",
+      "api_type": "property",
+      "framework": "UIKit",
+      "deprecated_version": "13.0",
+      "replacement": "UIWindowScene.interfaceOrientation",
+      "context": "let orientation = UIApplication.shared.statusBarOrientation",
+      "severity": "warning"
+    },
+    {
+      "file_path": "SampleProject/ViewControllers/MainViewController.swift",
+      "line_number": 23,
+      "api_name": "UIApplication.statusBarFrame",
+      "api_type": "property",
+      "framework": "UIKit",
+      "deprecated_version": "13.0",
+      "replacement": "UIWindowScene.statusBarManager.statusBarFrame",
+      "context": "let frame = UIApplication.shared.statusBarFrame",
+      "severity": "warning"
+    },
+    {
+      "file_path": "SampleProject/ViewControllers/MainViewController.swift",
+      "line_number": 33,
+      "api_name": "UIApplication.setStatusBarHidden",
+      "api_type": "method",
+      "framework": "UIKit",
+      "deprecated_version": "9.0",
+      "replacement": "prefersStatusBarHidden",
+      "context": "UIApplication.shared.setStatusBarHidden(false, with: .fade)",
+      "severity": "error"
+    },
+    {
+      "file_path": "SampleProject/ViewControllers/MainViewController.swift",
+      "line_number": 36,
+      "api_name": "UIApplication.setStatusBarStyle",
+      "api_type": "method",
+      "framework": "UIKit",
+      "deprecated_version": "9.0",
+      "replacement": "preferredStatusBarStyle",
+      "context": "UIApplication.shared.setStatusBarStyle(.lightContent, animated: true)",
+      "severity": "error"
+    },
+    {
+      "file_path": "SampleProject/ViewControllers/MainViewController.swift",
+      "line_number": 41,
+      "api_name": "UIAlertView",
+      "api_type": "class",
+      "framework": "UIKit",
+      "deprecated_version": "9.0",
+      "replacement": "UIAlertController",
+      "context": "let alert = UIAlertView(title: \"Warning\",",
+      "severity": "error"
+    },
+    {
+      "file_path": "SampleProject/ViewControllers/MainViewController.swift",
+      "line_number": 50,
+      "api_name": "UIActionSheet",
+      "api_type": "class",
+      "framework": "UIKit",
+      "deprecated_version": "8.3",
+      "replacement": "UIAlertController",
+      "context": "let actionSheet = UIActionSheet(title: \"Choose Action\",",
+      "severity": "error"
+    }
+  ]
+}
